@@ -16,14 +16,14 @@ Este proyecto es el Capstone de Front-end para el restaurante Little Lemon. Es u
    cd little-lemon-booking
 
 2. **Instala las dependencias:**
-  ```bash
-  npm install
+    ```bash
+    npm install
 
 3. **Ejecuta la aplicación en modo de desarrollo:**
-  ```bash
-  npm start
+    ```bash
+    npm start
 Abre http://localhost:3000 para verlo en tu navegador.
 
 4. **Ejecuta las pruebas unitarias:**
-  ```bash
-  npm test
+    ```bash
+    npm test
